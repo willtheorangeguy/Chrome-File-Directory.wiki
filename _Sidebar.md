@@ -1,4 +1,4 @@
-**Want a basic overview?** Read the [`README.md`](https://github.com/willtheorangeguy/Chrome-File-Directory/#readme). 
+**Want a basic overview?** Read the [`README`](https://github.com/willtheorangeguy/Chrome-File-Directory/#readme). 
 
 **Want to download the project?** Head to the [Releases](https://github.com/willtheorangeguy/Chrome-File-Directory//releases/latest) page. 
 
